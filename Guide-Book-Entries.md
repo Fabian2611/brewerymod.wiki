@@ -21,4 +21,4 @@ Note that all built-in brews have a 'order' value of 0, and are thus sorted in t
 You can either choose a different number for your entries to sort them before or after the built-in brews, or you can use 0 so that they are also sorted lexiographically.
 
 ### Translation Keys
-An explanation of translation keys can be found [here](./custom_recipes.md#localization).
+An explanation of translation keys can be found [here](https://github.com/Fabian2611/brewerymod/wiki/Custom-Brews-&-Recipes#localization).
