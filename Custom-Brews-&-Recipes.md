@@ -1,5 +1,9 @@
 You can add your own brews and recipes to the mod by using **datapacks**.
 
+> [!IMPORTANT]
+> Since originally writing this page, I have created a datapack generator available [here](https://fabian2611.github.io/brewerymod/).
+> This page will be kept available, but using the generator instead is highly recommended, as it handles all the syntax for you and lets you focus on the content you want to add.
+
 ## Adding a brew type
 For adding a new brew type, you need to create a new JSON file in the `data/brewery/brew_types/` folder of your datapack.
 It should be named like your brew type, e.g. `cool_brew.json`.
