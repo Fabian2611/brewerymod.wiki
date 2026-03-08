@@ -10,11 +10,15 @@ For adding a new brew type, you need to create a new JSON file in the `data/brew
 It should be named like your brew type, e.g. `cool_brew.json`.
 The content will look something like this:
 
+> [!NOTE]
+> The customTexture field was implemented in version 1.3.0 of the mod and is not functional in earlier versions.
+
 ```json5
 {
   "builtin": false, // If true, this brew type is treated as a built-in brew type and will be disabled if the config useBuiltinBrews is set to false. You should normally keep this as false.
   "customLore": "yournamespace.brew.cool_brew.lore", // The lore of the brew, as seen when hovering over it. Can be a translation key or literal text.
   "customName": "yournamespace.brew.cool_brew.name", // The name of the brew. Can be a translation key or literal text.
+  "customTexture": "yournamespace:item/cool_brew", // The resource location of your brew's custom texture. Can be left empty to use the normal potion with a tint (defined below) instead. May cause issues with semitransparent textures; each pixel's opacity should be either 0% or 100%.
   "effects": [ // This opens a list of effects that the brew will apply when consumed.
     {
       "amplifier": 1, // The amplifier of the effect, e.g. 0 for level I, 1 for level II, etc.
@@ -28,9 +32,9 @@ The content will look something like this:
                                                    // For e.g. Fire Resistance, you can find the ID at https://minecraft.wiki/w/Fire_Resistance#ID.
     }
   ],
-  "maxAlcoholLevel": 2, // Unused.
+  "maxAlcoholLevel": 2, // Unused. You can safely leave this out.
   "maxPurity": 5, // The maximum possible purity of the brew.
-  "tintColor": 10231566 // The color of the brew, as a decimal RGB value. This is used for the tint of the brew item and the water color in the brewing cauldron.
+  "tintColor": 10231566 // The color of the brew, as a decimal RGB value. This is used for the tint of the brewed potion (if customTexture is not set) and the water color in the brewing cauldron.
                         // You can calculate this value as (red * 65536) + (green * 256) + blue, where red, green and blue are the RGB values in the range of 0-255.
                         // I usually use a color picker tool to get the RGB hex value and then convert it to decimal.
 }
