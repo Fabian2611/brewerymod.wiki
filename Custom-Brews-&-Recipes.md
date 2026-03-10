@@ -3,7 +3,8 @@ You can add your own brews and recipes to the mod by using **datapacks**.
 > [!IMPORTANT]
 > Since originally writing this page, I have created a datapack generator available [here](https://fabian2611.github.io/brewerymod/).
 > This page will be kept available, but using the generator instead is highly recommended, as it handles all the syntax for you and lets you focus on the content you want to add.
-> Note that the localization section of this page may still be helpful, even if you use the generator.
+> The generator does *not* support cocktail recipes.
+> Note that the localization section of this page may also still be helpful, even if you use the generator.
 
 ## Adding a brew type
 For adding a new brew type, you need to create a new JSON file in the `data/brewery/brew_types/` folder of your datapack.
@@ -11,7 +12,10 @@ It should be named like your brew type, e.g. `cool_brew.json`.
 The content will look something like this:
 
 > [!NOTE]
-> The customTexture field was implemented in version 1.3.0 of the mod and is not functional in earlier versions.
+> The `customTexture` field was implemented in version 1.3.0 of the mod and is not functional in earlier versions.
+
+> [!NOTE]
+> The `overageable` field was implemented in version 1.4.0 of the mod and is not functional in earlier versions.
 
 ```json5
 {
@@ -19,6 +23,7 @@ The content will look something like this:
   "customLore": "yournamespace.brew.cool_brew.lore", // The lore of the brew, as seen when hovering over it. Can be a translation key or literal text.
   "customName": "yournamespace.brew.cool_brew.name", // The name of the brew. Can be a translation key or literal text.
   "customTexture": "yournamespace:item/cool_brew", // The resource location of your brew's custom texture. Can be left empty to use the normal potion with a tint (defined below) instead. May cause issues with semitransparent textures; each pixel's opacity should be either 0% or 100%.
+  "overageable": true,  // Whether this brew can be aged for longer to get a special "Aged for X year(s)" lore. Brews that have this disabled spoil when aged for too long. Does only work when aging is configured in the brew's recipe.
   "effects": [ // This opens a list of effects that the brew will apply when consumed.
     {
       "amplifier": 1, // The amplifier of the effect, e.g. 0 for level I, 1 for level II, etc.
@@ -40,7 +45,7 @@ The content will look something like this:
 }
 ```
 
-## Adding a recipe
+## Adding a brewing recipe
 To add a recipe for your brew type, you need to create a new JSON file in the `data/brewery/recipes/` folder of your datapack.
 It should be named like your brew type, e.g. `cool_brew.json`, except when you define multiple recipes for a single brew type. In this case, you should name the files like `cool_brew_from_sugarcane.json`, `cool_brew_from_bamboo.json`, etc. to distinguish them.
 The content will look something like this:
@@ -78,8 +83,37 @@ The content will look something like this:
 
 If you are still unsure on how to use this, you can take a look at this mod's source code, which contains the built-in brews [here](https://github.com/Fabian2611/brewerymod/tree/master/src/main/resources/data/brewery/brew_types), and the built-in recipes [here](https://github.com/Fabian2611/brewerymod/tree/master/src/main/resources/data/brewery/recipes).
 
+## Adding a cocktail recipe
+> [!NOTE]
+> This feature was implemented in version 1.4.0 of the mod and is not functional in earlier versions.
+
+> [!NOTE]
+> The cocktail station can only hold up to 4 stacks of items, and each brew takes up one whole slot. Keep this in mind when creating your recipes!
+
+To add a cocktail recipe, you also need to create a new JSON file in the `data/brewery/recipes/` folder of your datapack.
+It should be named like your brew type, e.g. `cool_brew.json`, except when you define multiple recipes for a single brew type. In this case, you should name the files like `cool_brew_from_sugarcane.json`, `cool_brew_from_bamboo.json`, etc. to distinguish them.
+The content will look something like this:
+
+```json5
+{
+  "type": "brewery:cocktail", // This line needs to be present in every cocktail recipe.
+  "cocktail_data": {
+    "brew_inputs": [ // A list of brews this is mixed from
+      { "brewTypeId": "whiskey", "count": 1 }, // The brew's ID (its file name in /data/yournamespace/brew_types/) and how many of it are needed.
+      { "brewTypeId": "beer", "count": 2 } // can be multiple
+    ],
+    "extras": [ // A list of extra items you need to add in the mixing station.
+      { "item": "minecraft:glow_berries", "minCount": 4, "maxCount": 8 }
+    ],
+    "result_brew_type": "highball" // The ID of the brew that should result from this recipe.
+  }
+}
+```
+
+If you are still unsure on how to do this, you can take a look at some builtin cocktail recipes: [daiquiri](https://github.com/Fabian2611/brewerymod/blob/master/src/main/resources/data/brewery/recipes/daiquiri.json), [highball](https://github.com/Fabian2611/brewerymod/blob/master/src/main/resources/data/brewery/recipes/highball.json) and [flip](https://github.com/Fabian2611/brewerymod/blob/master/src/main/resources/data/brewery/recipes/flip.json).
+
 ## Localization
-For the customLore and customName, you can use translation keys to allow for localization.
+For the `customLore` and `customName` fields, you can use translation keys to allow for localization.
 `yournamespace` should be replaced with your resource pack's namespace, where the localization files are stored.
 More on this can be found at the [Minecraft Wiki](https://minecraft.wiki/w/Resource_pack#Language). You can also (unintendedly) use literal text. If your text collides with a translation key, the translation key will be prioritized.
 
