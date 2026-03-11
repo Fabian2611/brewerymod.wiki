@@ -1,4 +1,4 @@
-Below is a table of all builin brews and recipes the mod provides. Recipes which show 0 / N/A in all columns are cocktails and need to be seeb on the cocktail page.
+Below is a table of all builin brews and recipes the mod provides. Recipes which show 0 / N/A in all columns are cocktails and need to be seen on the cocktail page.
 
 | Name | Effects | Ingredients | Brewing (min) | Distillation | Aging (min / days) | Wood Types | Max Purity | Overageable |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
