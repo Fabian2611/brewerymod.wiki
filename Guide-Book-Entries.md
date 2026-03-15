@@ -1,3 +1,6 @@
+> [!NOTE]
+> This feature has been replaced by a Patchouli guide book. While this page is not obsolete, it is recommended to write an extension resource pack to said book instead.
+
 The mod provides a guide book that contains vague hints for all built-in brews.
 You can add your own entries to this book via a **resource pack**.
 
