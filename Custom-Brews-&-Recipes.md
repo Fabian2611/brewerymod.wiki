@@ -88,7 +88,7 @@ If you are still unsure on how to use this, you can take a look at this mod's so
 > This feature was implemented in version 1.4.0 of the mod and is not functional in earlier versions.
 
 > [!NOTE]
-> The cocktail station can only hold up to 4 stacks of items, and each brew takes up one whole slot. Keep this in mind when creating your recipes!
+> The cocktail station can hold up to 4 brews and up to three stacks of different items.
 
 To add a cocktail recipe, you also need to create a new JSON file in the `data/brewery/recipes/` folder of your datapack.
 It should be named like your brew type, e.g. `cool_brew.json`, except when you define multiple recipes for a single brew type. In this case, you should name the files like `cool_brew_from_sugarcane.json`, `cool_brew_from_bamboo.json`, etc. to distinguish them.
