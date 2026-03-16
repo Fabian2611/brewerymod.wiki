@@ -14,7 +14,8 @@ Below is a table of all builin brews and recipes the mod provides:
 | Cachaca | Alcohol 2 (120s), Speed 2 (30s) | 2x Green Wool, 3x Sugar Cane | 3.0 | glowstone_dust | 80.0 / 4.0 | acacia, jungle | 3 | No |
 | Champagne | Alcohol 2 (120s) | 2x Apple, 1x Gold Nugget, 1x Sugar | 5.0 | glowstone_dust | 40.0 / 2.0 | oak, dark_oak, spruce | 6 | No |
 | Clear Gin | Alcohol 3 (180s) | 4x Wheat, 4x Beetroot Seeds | 3.0 | redstone | 120.0 / 6.0 | birch | 4 | No |
-| Coffee | Regeneration 1 (20s), Speed 1 (60s) | 12x Cocoa Beans | 2.0 | N/A | N/A | Any | 3 | No |
+| Coffee Essence | Nausea 1 (10s) | 6x Ground Coffee | 2.0 | N/A | N/A | Any | 5 | No |
+| Coffee Extract | Nausea 2 (20s) | 12x Ground Coffee | 4.0 | N/A | N/A | Any | 5 | No |
 | Cognac | Alcohol 3 (240s), Haste 1 (75s) | 8x Dandelion | 5.0 | redstone | 220.0 / 11.0 | mangrove, bamboo, cherry | 8 | Yes |
 | Cream Stout | Alcohol 1 (120s) | 8x Wheat, 1x Milk Bucket, 12x Cocoa Beans | 3.0 | redstone | 40.0 / 2.0 | acacia | 3 | No |
 | Dandelion Wine | Alcohol 2 (240s), Night Vision 1 (120s) | 12x Dandelion | 4.0 | redstone | 200.0 / 10.0 | acacia, birch, dark_oak, jungle, oak, spruce, crimson, warped, mangrove, bamboo, cherry | 5 | Yes |
@@ -23,7 +24,6 @@ Below is a table of all builin brews and recipes the mod provides:
 | Gammel Dansk | Alcohol 1 (120s) | 8x Dark Oak Leaves, 6x Poppy, 1x Dandelion | 6.0 | glowstone_dust | 100.0 / 5.0 | acacia, birch, dark_oak, jungle, oak, spruce, crimson, warped, mangrove, bamboo, cherry | 2 | Yes |
 | Gin | Alcohol 3 (270s), Speed 1 (240s) | 12x Potato, 5x Sweet Berries, 6x Wheat Seeds | 10.0 | glowstone_dust | N/A | Any | 8 | No |
 | Kossu | Alcohol 3 (300s), Haste 2 (60s), Resistance 1 (120s) | 4x Seeds, 4x Clay Ball, 4x Sugar, 3x Quartz | 4.0 | glowstone_dust | 80.0 / 4.0 | birch, spruce, dark_oak | 3 | No |
-| Latte | Regeneration 2 (15s), Speed 1 (45s) | 20x Cocoa Beans, 1x Milk Bucket | 3.0 | N/A | N/A | Any | 3 | No |
 | London Gin | Alcohol 3 (270s), Speed 1 (210s) | 8x Potato, 6x Glow Berries, 6x Beetroot Seeds | 12.5 | glowstone_dust | N/A | Any | 10 | No |
 | Mead | Alcohol 1 (120s) | 6x Sugar Cane | 3.0 | N/A | 40.0 / 2.0 | oak | 3 | Yes |
 | Melon Schnapps | Alcohol 3 (240s), Strength 1 (120s) | 16x Melon Slice, 5x Melon Seeds, 2x Glistering Melon Slice | 4.0 | glowstone_dust | N/A | Any | 5 | No |
