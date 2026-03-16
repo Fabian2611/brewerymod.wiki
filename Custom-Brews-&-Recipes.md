@@ -119,8 +119,7 @@ If you are still unsure on how to do this, you can take a look at some builtin c
 > [!NOTE]
 > The coffee maker can hold up to 3 brews and up to two stacks of different items.
 
-To add a coffee recipe, you also need to create a new JSON file in the `data/brewery/recipes/` folder of your datapack.
-It should be named like your brew type, e.g. `cool_brew.json`, except when you define multiple recipes for a single brew type. In this case, you should name the files like `cool_brew_from_sugarcane.json`, `cool_brew_from_bamboo.json`, etc. to distinguish them.
+This is basically the exact same as a cocktail recipe, except for `type` being `"brewery:coffee"` and `cocktail_data` being renamed to `coffee_data`.
 The content will look something like this:
 
 ```json5
