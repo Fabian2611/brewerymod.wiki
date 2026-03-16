@@ -102,7 +102,7 @@ The content will look something like this:
       { "brewTypeId": "whiskey", "count": 1 }, // The brew's ID (its file name in /data/yournamespace/brew_types/) and how many of it are needed.
       { "brewTypeId": "beer", "count": 2 } // can be multiple
     ],
-    "extras": [ // A list of extra items you need to add in the mixing station.
+    "extras": [ // A list of extra items you need to add in the cocktail station.
       { "item": "minecraft:glow_berries", "minCount": 4, "maxCount": 8 }
     ],
     "result_brew_type": "highball" // The ID of the brew that should result from this recipe.
@@ -111,6 +111,35 @@ The content will look something like this:
 ```
 
 If you are still unsure on how to do this, you can take a look at some builtin cocktail recipes: [daiquiri](https://github.com/Fabian2611/brewerymod/blob/master/src/main/resources/data/brewery/recipes/daiquiri.json), [highball](https://github.com/Fabian2611/brewerymod/blob/master/src/main/resources/data/brewery/recipes/highball.json) and [flip](https://github.com/Fabian2611/brewerymod/blob/master/src/main/resources/data/brewery/recipes/flip.json).
+
+## Adding a coffee recipe
+> [!NOTE]
+> This feature was implemented in version 1.6.0 of the mod and is not functional in earlier versions.
+
+> [!NOTE]
+> The coffee maker can hold up to 3 brews and up to two stacks of different items.
+
+To add a coffee recipe, you also need to create a new JSON file in the `data/brewery/recipes/` folder of your datapack.
+It should be named like your brew type, e.g. `cool_brew.json`, except when you define multiple recipes for a single brew type. In this case, you should name the files like `cool_brew_from_sugarcane.json`, `cool_brew_from_bamboo.json`, etc. to distinguish them.
+The content will look something like this:
+
+```json5
+{
+  "type": "brewery:coffee", // This line needs to be present in every cocktail recipe.
+  "coffee_data": {
+    "brew_inputs": [ // A list of brews this is made from; usually only coffee_essence or coffee_extract
+      { "brewTypeId": "coffee_essence", "count": 1 }, // The brew's ID (its file name in /data/yournamespace/brew_types/) and how many of it are needed; can be multiple
+    ],
+    "extras": [ // A list of extra items you need to add in the coffee maker.
+      { "item": "minecraft:milk_bucket", "minCount": 1, "maxCount": 1 },
+      { "item": "minecraft:sugar", "minCount": 1, "maxCount": 1 }
+    ],
+    "result_brew_type": "latte" // The ID of the brew that should result from this recipe.
+  }
+}
+```
+
+If you are still unsure on how to do this, you can take a look at some builtin coffee recipes: [latte](https://github.com/Fabian2611/brewerymod/blob/master/src/main/resources/data/brewery/recipes/latte.json), [mocha](https://github.com/Fabian2611/brewerymod/blob/master/src/main/resources/data/brewery/recipes/mocha.json) and [espresso](https://github.com/Fabian2611/brewerymod/blob/master/src/main/resources/data/brewery/recipes/espresso.json).
 
 ## Localization
 For the `customLore` and `customName` fields, you can use translation keys to allow for localization.
