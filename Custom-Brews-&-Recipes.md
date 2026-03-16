@@ -127,7 +127,7 @@ The content will look something like this:
   "type": "brewery:coffee", // This line needs to be present in every cocktail recipe.
   "coffee_data": {
     "brew_inputs": [ // A list of brews this is made from; usually only coffee_essence or coffee_extract
-      { "brewTypeId": "coffee_essence", "count": 1 }, // The brew's ID (its file name in /data/yournamespace/brew_types/) and how many of it are needed; can be multiple
+      { "brewTypeId": "coffee_essence", "count": 1 } // The brew's ID (its file name in /data/yournamespace/brew_types/) and how many of it are needed; can be multiple
     ],
     "extras": [ // A list of extra items you need to add in the coffee maker.
       { "item": "minecraft:milk_bucket", "minCount": 1, "maxCount": 1 },
