@@ -22,7 +22,7 @@ The content will look something like this:
   "builtin": false, // If true, this brew type is treated as a built-in brew type and will be disabled if the config useBuiltinBrews is set to false. You should normally keep this as false.
   "customLore": "yournamespace.brew.cool_brew.lore", // The lore of the brew, as seen when hovering over it. Can be a translation key or literal text.
   "customName": "yournamespace.brew.cool_brew.name", // The name of the brew. Can be a translation key or literal text.
-  "customTexture": "yournamespace:item/cool_brew", // The resource location of your brew's custom texture. Can be left empty to use the normal potion with a tint (defined below) instead. May cause issues with semitransparent textures; each pixel's opacity should be either 0% or 100%.
+  "customTexture": "yournamespace:item/cool_brew", // The resource location of your brew's custom texture or model. May cause issues with semitransparent textures; each pixel's opacity should be either 0% or 100%.
   "overageable": true,  // Whether this brew can be aged for longer to get a special "Aged for X year(s)" lore. Brews that have this disabled spoil when aged for too long. Does only work when aging is configured in the brew's recipe.
   "effects": [ // This opens a list of effects that the brew will apply when consumed.
     {
@@ -44,6 +44,8 @@ The content will look something like this:
                         // I usually use a color picker tool to get the RGB hex value and then convert it to decimal.
 }
 ```
+
+If `customTexture` is not set, the default Minecraft potion will be used, tinted by `tintColor`. If `customTexture` is set, the mod will check whether this is a valid item model location. If it is, this model will be rendered. If it is a valid item texture location, that texture will be used. If the model resource location is additionally present in the `tintableTextures` client config key, `layer0` of that model will be tinted by `tintColor`, and `layer1` will be added like normal.
 
 ## Adding a brewing recipe
 To add a recipe for your brew type, you need to create a new JSON file in the `data/brewery/recipes/` folder of your datapack.
