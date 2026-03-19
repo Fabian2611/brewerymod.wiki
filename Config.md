@@ -31,3 +31,8 @@ On dedicates servers, the config files will be located in the `/world/serverconf
   - **Range**: `[0, 255]`
   - **Description**: Minimum alcohol amplifier needed to have a chance to apply the mod's alcohol poisoning effect.
 
+
+### Client Config
+- `tintableTextures` (List of Strings):
+  - **Default**: `["minecraft:item/potion", "brewery:item/tea_glass", "brewery:item/tea_glass_steaming", "brewery:item/tea_jug", "brewery:item/tea_jug_steaming", "brewery:item/coffee_mug"]`
+  - **Description**: A list of texture/model resource locations that should be tinted when used as a brew's customTexture. `minecraft:item/potion` is required for brews with no customTexture to be tinted properly.
